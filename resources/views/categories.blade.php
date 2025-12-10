@@ -1,4 +1,5 @@
 <x-layout>
+    <script src="https://cdn.tailwindcss.com"></script>
     <x-slot:title>
         Daftar Kategori
     </x-slot:title>

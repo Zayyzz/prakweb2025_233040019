@@ -1,6 +1,7 @@
 <x-layout>
+    <script src="https://cdn.tailwindcss.com"></script>
     <x-slot:title>
-        Halaman Contact
+        Contact
     </x-slot:title>
-    <p>Ini halaman Contact</p>
+    <h1>Contact</h1>
 </x-layout>

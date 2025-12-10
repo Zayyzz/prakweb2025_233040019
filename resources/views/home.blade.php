@@ -1,6 +1,5 @@
-<x-layout>
-    <x-slot:title>
-        Halaman Home
-    </x-slot:title>
-    <p>Ini halaman Home</p>
+<?php $title = 'Halaman Home'; ?>
+<script src="https://cdn.tailwindcss.com"></script>
+<x-layout :$title>
+    <p>Ini adalah halaman Home</p>
 </x-layout>

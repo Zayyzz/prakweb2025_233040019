@@ -12,6 +12,7 @@ class Category extends Model
     
     protected $guarded = ['id'];
 
+
     public function posts(): HasMany
     {
         return $this->hasMany(Post::class, 'category_id');

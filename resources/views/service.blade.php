@@ -1,6 +1,6 @@
 <x-layout>
     <x-slot:title>
-        Halaman Services
+        Halaman Service
     </x-slot:title>
-    <p>Ini halaman Services</p>
+    <h1>Ini Halaman Service</h1>
 </x-layout>

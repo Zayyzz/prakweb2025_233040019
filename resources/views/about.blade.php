@@ -2,5 +2,5 @@
     <x-slot:title>
         Halaman About
     </x-slot:title>
-    <p>Ini halaman About</p>
+    <h1>Ini Halaman About</h1>
 </x-layout>
